@@ -161,6 +161,14 @@ export const staticSearch = [
     "text": "Ledige stillinger Vil du bli en del av Tysvær Elektro? Se mulighetene hos oss. Hele Haugalandet Vi søker elektriker Vi ser etter en elektriker med fagbrev gr. L og førerkort klasse B som ønsker å jobbe med installasjoner, service og vedlikehold hos lokale kunder. Les stillingsannonsen Hele Haugalandet Vi søker elektriker / elkontrollør Vi søker en montør/elektriker som også utfører elkontroll på Haugalandet. Vi ønsker helst NEK 405-3-sertifisering for næringsbygg, men sertifisering kun for bolig er også aktuelt. Elektrikerfagbrev gr. L og førerkort klasse B er krav. Les stillingsannonsen"
   },
   {
+    "title": "Standard leverings- og betalingsbetingelser",
+    "url": "/leveringsbetingelser",
+    "type": "page",
+    "label": "Side",
+    "summary": "",
+    "text": "Standard leverings- og betalingsbetingelser"
+  },
+  {
     "title": "Anne Grethe Dueland",
     "url": "/om-oss/anne.grethe.dueland",
     "type": "employee",
