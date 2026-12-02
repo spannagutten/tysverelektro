@@ -134,7 +134,7 @@ export const staticSearch = [
     "type": "page",
     "label": "Side",
     "summary": "Ta gjerne kontakt med oss dersom du trenger hjelp med elektriske installasjoner, service eller feilsøking. Send oss en e-post eller ring oss, så hjelper vi deg.",
-    "text": "Kontakt oss Ta gjerne kontakt med oss dersom du trenger hjelp med elektriske installasjoner, service eller feilsøking. Send oss en e-post eller ring oss, så hjelper vi deg. Ring oss: 934 97 622 Telefontid: mandag–fredag 08:00–15:00 E-post: post@tysverelektro.no Du kan sende oss e-post hele døgnet. Vi svarer så snart vi har anledning. Følg oss: Facebook Instagram"
+    "text": "Kontakt oss Ta gjerne kontakt med oss dersom du trenger hjelp med elektriske installasjoner, service eller feilsøking. Send oss en e-post eller ring oss, så hjelper vi deg. Ring oss: 934 97 622 E-post: post@tysverelektro.no Du kan sende oss e-post hele døgnet. Vi svarer så snart vi har anledning. Følg oss: Facebook Instagram"
   },
   {
     "title": "Vi søker elektriker",
